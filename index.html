@@ -138,6 +138,8 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
 .topbar .kakao-msg{margin:10px auto 0}
 .topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
 .topbar .kakao-msg{margin:10px auto 0}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
 .foot-icons{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 24px;margin:0}
 .flags,.sns{display:flex;gap:8px;align-items:center}
 .flags a{display:block;line-height:0;border-radius:3px;opacity:.75}
@@ -159,7 +161,7 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
   <h1>압구정 사랑니 발치</h1>
   <p class="lead">구강악안면외과 전문의가<br>사랑니 발치를 진료합니다.</p>
   <div class="btns">
-    <a class="btn main" href="https://web-production-23d43ac7.up.railway.app/ask">챗봇에게 물어보기</a>
+    <a class="btn main" href="/ask/">챗봇에게 물어보기</a>
     <a class="btn line" href="tel:010-2804-0432">전화 문의</a>
   </div>
 </header>
@@ -233,7 +235,7 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
   <h2>사랑니 정보</h2>
   <p>사랑니 발치 전후에 궁금한 내용은 유튜브, 블로그, 인스타그램에 정리해 두었습니다.</p>
   <div class="links">
-    <a href="https://web-production-23d43ac7.up.railway.app/ask"><img src="/img/icons/chat.svg" width="34" height="34" alt="">챗봇에게 물어보기<span>진료시간, 예약, 발치 후 관리처럼 궁금한 점을 글로 물어보세요</span></a>
+    <a href="/ask/"><img src="/img/icons/chat.svg" width="34" height="34" alt="">챗봇에게 물어보기<span>진료시간, 예약, 발치 후 관리처럼 궁금한 점을 글로 물어보세요</span></a>
     <a href="https://www.youtube.com/@압구정사랑이아프니"><img src="/img/icons/youtube.svg" width="34" height="34" alt="">유튜브 압구정사랑이아프니<span>사랑니 발치 후 주의사항, 아파요? 시리즈</span></a>
     <a href="https://blog.naver.com/a4rang2"><img src="/img/icons/blog.svg" width="34" height="34" alt="">네이버 블로그<span>사랑니 발치 이야기</span></a>
     <a href="https://www.instagram.com/a4rang2/"><img src="/img/icons/instagram.svg" width="34" height="34" alt="">인스타그램<span>병원 소식</span></a>
@@ -252,7 +254,7 @@ document.querySelector('.kakao-id').addEventListener('click',function(){
   if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
 });
 </script>
-<a class="chatfab" href="https://web-production-23d43ac7.up.railway.app/ask" aria-label="챗봇에게 물어보기"><img src="/img/icons/chat.svg" width="56" height="56" alt=""><span>챗봇</span></a>
+<a class="chatfab" href="/ask/" aria-label="챗봇에게 물어보기"><img src="/img/icons/chat.svg" width="56" height="56" alt=""><span>챗봇</span></a>
 <nav class="sticky" aria-label="빠른 예약">
   <a class="s-book" href="https://m.booking.naver.com/booking/13/bizes/773983">네이버 발치 예약</a>
   <a class="s-tel" href="tel:010-2804-0432">전화</a>
