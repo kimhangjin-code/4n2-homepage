@@ -82,9 +82,14 @@ img.doc{max-width:320px}
 .sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -2px 12px rgba(0,0,0,.08);z-index:10}
 .sticky a{flex:1;text-align:center;padding:14px 8px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
 .sticky .s-book{flex:2;background:#03c75a;color:#fff}.sticky .s-tel{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.chatfab{position:fixed;right:16px;bottom:96px;z-index:11;display:flex;flex-direction:column;align-items:center;text-decoration:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.2))}
+.chatfab img{width:56px;height:56px}.chatfab span{margin-top:-2px;font-size:11px;font-weight:700;color:var(--blue);background:#fff;border-radius:999px;padding:0 6px}
+@media(min-width:900px){.chatfab{bottom:28px;right:28px}}
 body{padding-bottom:84px}
 @media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
 footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;padding:24px 20px}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
 .topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
 .topbar .kakao-msg{margin:10px auto 0}
 .topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
