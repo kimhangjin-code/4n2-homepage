@@ -9,6 +9,13 @@
 <!-- 네이버 서치어드바이저 사이트 소유확인 코드 (등록 후 값 교체) -->
 <meta name="naver-site-verification" content="fcffb9fb27e07890f382362bd5fa607d16dc0180">
 <link rel="canonical" href="https://4n2.kr/">
+<link rel="alternate" hreflang="ko" href="https://4n2.kr/">
+<link rel="alternate" hreflang="en" href="https://4n2.kr/en/">
+<link rel="alternate" hreflang="ja" href="https://4n2.kr/ja/">
+<link rel="alternate" hreflang="zh" href="https://4n2.kr/zh/">
+<link rel="alternate" hreflang="th" href="https://4n2.kr/th/">
+<link rel="alternate" hreflang="ar" href="https://4n2.kr/ar/">
+<link rel="alternate" hreflang="x-default" href="https://4n2.kr/">
 <link rel="icon" href="/favicon.ico?v=2" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png?v=2">
@@ -49,7 +56,8 @@
   "sameAs": [
     "https://www.youtube.com/@압구정사랑이아프니",
     "https://naver.me/x8DOKqUr",
-    "https://blog.naver.com/a4rang2"
+    "https://blog.naver.com/a4rang2",
+    "https://www.instagram.com/a4rang2/"
   ]
 }
 </script>
@@ -78,8 +86,27 @@ td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;vertic
 th{width:30%;color:var(--sub);font-weight:600}
 .links a{display:block;padding:12px 14px;margin:8px 0;background:var(--bg);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
 .links a span{display:block;font-weight:400;color:var(--sub);font-size:14px}
+.info-list{list-style:none;padding:0;margin:0}
+.info-list li{display:flex;align-items:flex-start;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line)}
+.info-list li img{flex:0 0 22px;margin-top:2px}
+.info-list b{flex:0 0 72px;color:var(--sub);font-weight:600}
+.info-list span{flex:1;min-width:0}
+.map-img{display:block;margin:14px 0 0}.map-img img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.map-src{margin:4px 0 0;font-size:11px;color:var(--sub);text-align:right}
 img.photo{display:block;width:100%;height:auto;border-radius:12px;margin:14px 0}
 img.doc{max-width:320px}
+.loc-row{display:flex;align-items:center;gap:16px;margin:14px 0}
+.stn{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:6px 8px 6px 6px;border:2px solid #333;border-radius:999px;background:#fff}
+.stn-line{width:38px;height:38px;border-radius:50%;background:#F5A200;color:#fff;font-size:10px;font-weight:700;line-height:1.15;display:flex;align-items:center;justify-content:center;text-align:center}
+.stn-name{font-weight:700;font-size:15px;line-height:1.2;color:#222}
+.stn-name small{display:block;font-weight:400;font-size:10px;color:#666}
+.stn-exit{width:26px;height:26px;border-radius:6px;background:#F5A200;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.loc-text{margin:0;flex:1;min-width:0}
+@media(max-width:560px){.loc-row{gap:10px}.stn{gap:6px;padding:4px 6px 4px 4px}.stn-line{width:32px;height:32px;font-size:9px}.stn-name{font-size:13px}.stn-exit{width:22px;height:22px;font-size:13px}.loc-text{font-size:14px}}
+.doc-row{display:flex;gap:28px;align-items:center}
+.doc-row img.doc{flex:0 0 auto;width:42%;max-width:300px;margin:14px 0}
+.doc-text{flex:1;min-width:0}
+@media(max-width:560px){.doc-row{gap:14px;align-items:flex-start}.doc-row img.doc{width:36%;margin:4px 0}.doc-text p{margin-top:0}.doc-text{font-size:14px}.doc-text ul{padding-left:16px}.doc-text li{margin:3px 0}}
 .book{max-width:760px;margin:-22px auto 0;padding:0 20px;position:relative}
 .book a{display:block;background:#03c75a;color:#fff;text-decoration:none;text-align:center;border-radius:18px;padding:22px 18px;box-shadow:0 8px 24px rgba(3,199,90,.28)}
 .book a b{display:block;font-size:24px;line-height:1.3}
@@ -95,6 +122,14 @@ img.doc{max-width:320px}
 body{padding-bottom:84px}
 @media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
 footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;padding:24px 20px}
+.foot-icons{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin:0 0 16px}
+.flags,.sns{display:flex;gap:8px;align-items:center}
+.flags a{display:block;line-height:0;border-radius:3px;opacity:.75}
+.flags a:hover,.flags a[aria-current]{opacity:1}
+.flags a[aria-current]{outline:2px solid var(--blue);outline-offset:2px}
+.flags img{width:30px;height:20px;object-fit:cover;border-radius:2px}
+.sns a,.sns button{display:block;line-height:0;padding:0;border:0;background:none;cursor:pointer}.sns img{width:34px;height:34px}
+.kakao-msg{margin:0 auto 14px;max-width:420px;padding:10px 14px;background:#fff8c4;border-radius:10px;color:#3a1d1d;font-size:13px}
 </style>
 </head>
 <body>
@@ -131,7 +166,9 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
 
 <section id="doctor">
   <h2>원장 소개</h2>
+  <div class="doc-row">
   <img class="photo doc" src="img/doctor.jpg" width="800" height="800" loading="lazy" alt="압구정사랑이아프니 김항진 원장 (구강악안면외과 전문의) 진료실 사진">
+  <div class="doc-text">
   <p><strong>김항진 원장</strong> · 구강악안면외과 전문의</p>
   <ul>
     <li>서울대학교 치과대학 졸업</li>
@@ -140,28 +177,37 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
     <li>2019–2022년 미국 연수</li>
     <li>2022년부터 압구정사랑이아프니 진료</li>
   </ul>
+  </div>
+  </div>
 </section>
 
 <section id="info">
   <h2>진료 안내</h2>
-  <table>
-    <tr><th>진료시간</th><td>월–토 09:00–17:00<br>점심시간 12:00–13:00</td></tr>
-    <tr><th>휴진</th><td>일요일</td></tr>
-    <tr><th>발치 예약</th><td><a href="https://m.booking.naver.com/booking/13/bizes/773983"><strong>네이버 예약 바로가기</strong></a></td></tr>
-    <tr><th>문의</th><td><a href="tel:010-2804-0432">010-2804-0432</a><br>카카오톡 a4rang2</td></tr>
-  </table>
+  <ul class="info-list">
+    <li><img src="/img/icons/i-pin.svg" width="22" height="22" alt=""><b>주소</b><span>서울 강남구 선릉로161길 22 3층<br>압구정로데오역 6번 출구 도보 약 3분</span></li>
+    <li><img src="/img/icons/i-clock.svg" width="22" height="22" alt=""><b>진료시간</b><span>월–토 09:00–17:00<br>점심시간 12:00–13:00</span></li>
+    <li><img src="/img/icons/i-alert.svg" width="22" height="22" alt=""><b>휴진</b><span>일요일</span></li>
+    <li><img src="/img/icons/i-phone.svg" width="22" height="22" alt=""><b>전화</b><span><a href="tel:010-2804-0432">010-2804-0432</a><br>카카오톡 a4rang2</span></li>
+    <li><img src="/img/icons/i-car.svg" width="22" height="22" alt=""><b>주차</b><span>주차 불가<br>근처 유료 주차장을 이용해 주세요. 주차비 지원이 되지 않는 점 양해 부탁드립니다.</span></li>
+    <li><img src="/img/icons/i-cal.svg" width="22" height="22" alt=""><b>예약</b><span><a href="https://m.booking.naver.com/booking/13/bizes/773983"><strong>네이버 예약 바로가기</strong></a></span></li>
+  </ul>
 </section>
 
 <section id="location">
   <h2>오시는 길</h2>
-  <img class="photo" src="img/building.jpg" width="1200" height="796" loading="lazy" alt="압구정사랑이아프니구강악안면외과치과의원 건물 외관과 간판, 압구정로데오역 근처 사랑니 발치 치과">
-  <p>서울 강남구 선릉로161길 22 3층 (신사동 661-15)<br>압구정로데오역 6번 출구에서 도보 약 3분</p>
+  <div class="loc-row">
+    <div class="stn" aria-label="수인분당선 압구정로데오역 6번 출구"><span class="stn-line">수인<br>분당</span><span class="stn-name">압구정로데오<small>Apgujeong Rodeo</small></span><span class="stn-exit">6</span></div>
+    <p class="loc-text">서울 강남구 선릉로161길 22 3층 (신사동 661-15)<br><strong>압구정로데오역 6번 출구</strong>에서 도보 약 3분</p>
+  </div>
+  <a class="map-img" href="https://naver.me/x8DOKqUr"><img src="/img/map.png" width="702" height="417" loading="lazy" alt="압구정로데오역 6번 출구에서 압구정사랑이아프니구강악안면외과치과의원까지 지도 (선릉로161길)"></a>
+  <p class="map-src">지도 © NAVER Corp.</p>
   <div class="maps">
     <a class="nv" href="https://naver.me/x8DOKqUr">네이버 지도<span>길찾기</span></a>
     <a class="kk" href="https://map.kakao.com/link/to/%EC%95%95%EA%B5%AC%EC%A0%95%EC%82%AC%EB%9E%91%EC%9D%B4%EC%95%84%ED%94%84%EB%8B%88,37.5275301,127.0386368">카카오맵<span>길찾기</span></a>
     <a class="tm" id="tmap" href="tmap://route?rGoName=%EC%95%95%EA%B5%AC%EC%A0%95%EC%82%AC%EB%9E%91%EC%9D%B4%EC%95%84%ED%94%84%EB%8B%88&amp;rGoX=127.0386368&amp;rGoY=37.5275301">티맵<span>길안내</span></a>
   </div>
   <p id="tmapNote">티맵은 휴대폰에 티맵 앱이 설치되어 있을 때 열립니다.</p>
+  <img class="photo" src="img/building.jpg" width="1200" height="796" loading="lazy" alt="압구정사랑이아프니구강악안면외과치과의원 건물 외관과 간판, 압구정로데오역 근처 사랑니 발치 치과">
 </section>
 
 <section id="more">
@@ -170,14 +216,66 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
   <div class="links">
     <a href="https://www.youtube.com/@압구정사랑이아프니">유튜브 압구정사랑이아프니<span>사랑니 발치 후 주의사항, 아파요? 시리즈</span></a>
     <a href="https://blog.naver.com/a4rang2">네이버 블로그<span>사랑니 발치 이야기</span></a>
+    <a href="https://www.instagram.com/a4rang2/">인스타그램<span>병원 소식</span></a>
   </div>
 </section>
 </main>
 
 <footer>
+  <div class="foot-icons"><nav class="flags" aria-label="언어"><a href="/" hreflang="ko" lang="ko" title="한국어" aria-current="page"><img src="/img/icons/kr.svg" width="30" height="20" alt="한국어"></a><a href="/en/" hreflang="en" lang="en" title="English"><img src="/img/icons/us.svg" width="30" height="20" alt="English"></a><a href="/ja/" hreflang="ja" lang="ja" title="日本語"><img src="/img/icons/jp.svg" width="30" height="20" alt="日本語"></a><a href="/zh/" hreflang="zh" lang="zh" title="中文"><img src="/img/icons/cn.svg" width="30" height="20" alt="中文"></a><a href="/th/" hreflang="th" lang="th" title="ไทย"><img src="/img/icons/th.svg" width="30" height="20" alt="ไทย"></a><a href="/ar/" hreflang="ar" lang="ar" title="العربية"><img src="/img/icons/ae.svg" width="30" height="20" alt="العربية"></a></nav><div class="sns"><a href="https://www.youtube.com/@압구정사랑이아프니" title="YouTube"><img src="/img/icons/youtube.svg" width="34" height="34" alt="YouTube"></a><a href="https://blog.naver.com/a4rang2" title="네이버 블로그"><img src="/img/icons/blog.svg" width="34" height="34" alt="네이버 블로그"></a><a href="https://www.instagram.com/a4rang2/" title="Instagram"><img src="/img/icons/instagram.svg" width="34" height="34" alt="Instagram"></a><button type="button" class="kakao-id" title="KakaoTalk ID a4rang2"><img src="/img/icons/kakao.svg" width="34" height="34" alt="KakaoTalk"></button></div></div>
+  <p class="kakao-msg" role="status" hidden>카카오톡 ID <b>a4rang2</b> 를 복사했습니다. 카카오톡 친구 추가 → ID로 추가에 붙여 넣으세요.</p>
   압구정사랑이아프니구강악안면외과치과의원 · 대표자 김항진<br>
   서울 강남구 선릉로161길 22 3층 · 010-2804-0432
 </footer>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
+<script>
+document.querySelector('.kakao-id').addEventListener('click',function(){
+  var m=document.querySelector('.kakao-msg');
+  function show(){m.hidden=false;}
+  if(navigator.clipboard){navigator.clipboard.writeText('a4rang2').then(show,show);}else{show();}
+});
+</script>
 <nav class="sticky" aria-label="빠른 예약">
   <a class="s-book" href="https://m.booking.naver.com/booking/13/bizes/773983">네이버 발치 예약</a>
   <a class="s-tel" href="tel:010-2804-0432">전화</a>
