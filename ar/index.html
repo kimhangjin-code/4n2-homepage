@@ -46,8 +46,9 @@ ul{padding-left:20px;margin:8px 0}
 table{border-collapse:collapse;width:100%}
 td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{width:30%;color:var(--sub);font-weight:600}
-.links a{display:block;padding:12px 14px;margin:8px 0;background:var(--bg);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
+.links a{display:block;position:relative;padding:12px 14px 12px 60px;margin:8px 0;background:var(--bg);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
 .links a span{display:block;font-weight:400;color:var(--sub);font-size:14px}
+.links a img{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:34px;height:34px}
 .info-list{list-style:none;padding:0;margin:0}
 .info-list li{display:flex;align-items:flex-start;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line)}
 .info-list li img{flex:0 0 22px;margin-top:2px}
@@ -84,19 +85,32 @@ img.doc{max-width:320px}
 body{padding-bottom:84px}
 @media(min-width:900px){.sticky{display:none}body{padding-bottom:0}}
 footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;padding:24px 20px}
-.foot-icons{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:18px 28px;margin:0 0 16px}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
+.topbar{background:var(--bg);padding:10px 12px;border-bottom:1px solid var(--line)}
+.topbar .kakao-msg{margin:10px auto 0}
+.foot-icons{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px 24px;margin:0}
 .flags,.sns{display:flex;gap:8px;align-items:center}
 .flags a{display:block;line-height:0;border-radius:3px;opacity:.75}
 .flags a:hover,.flags a[aria-current]{opacity:1}
 .flags a[aria-current]{outline:2px solid var(--blue);outline-offset:2px}
-.flags img{width:30px;height:20px;object-fit:cover;border-radius:2px}
-.sns a,.sns button{display:block;line-height:0;padding:0;border:0;background:none;cursor:pointer}.sns img{width:34px;height:34px}
-.kakao-msg{margin:0 auto 14px;max-width:420px;padding:10px 14px;background:#fff8c4;border-radius:10px;color:#3a1d1d;font-size:13px}
+.flags img{width:27px;height:18px;object-fit:cover;border-radius:2px}
+.sns a,.sns button{display:block;line-height:0;padding:0;border:0;background:none;cursor:pointer}.sns img{width:30px;height:30px}
+.kakao-msg{margin:0 auto;max-width:420px;padding:10px 14px;background:#fff8c4;border-radius:10px;color:#3a1d1d;font-size:13px}
+[dir=rtl] .links a{padding:12px 60px 12px 14px}[dir=rtl] .links a img{left:auto;right:14px}
 [dir=rtl] ul{padding-left:0;padding-right:20px}[dir=rtl] th,[dir=rtl] td{text-align:right}
 @media(max-width:560px){[dir=rtl] .doc-text ul{padding-right:16px}}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="foot-icons"><nav class="flags" aria-label="اللغة"><a href="/" hreflang="ko" lang="ko" title="한국어"><img src="/img/icons/kr.svg" width="30" height="20" alt="한국어"></a><a href="/en/" hreflang="en" lang="en" title="English"><img src="/img/icons/us.svg" width="30" height="20" alt="English"></a><a href="/ja/" hreflang="ja" lang="ja" title="日本語"><img src="/img/icons/jp.svg" width="30" height="20" alt="日本語"></a><a href="/zh/" hreflang="zh" lang="zh" title="中文"><img src="/img/icons/cn.svg" width="30" height="20" alt="中文"></a><a href="/th/" hreflang="th" lang="th" title="ไทย"><img src="/img/icons/th.svg" width="30" height="20" alt="ไทย"></a><a href="/ar/" hreflang="ar" lang="ar" title="العربية" aria-current="page"><img src="/img/icons/ae.svg" width="30" height="20" alt="العربية"></a></nav><div class="sns"><a href="https://www.youtube.com/@압구정사랑이아프니" title="YouTube"><img src="/img/icons/youtube.svg" width="34" height="34" alt="YouTube"></a><a href="https://blog.naver.com/a4rang2" title="مدونة Naver"><img src="/img/icons/blog.svg" width="34" height="34" alt="مدونة Naver"></a><a href="https://www.instagram.com/a4rang2/" title="Instagram"><img src="/img/icons/instagram.svg" width="34" height="34" alt="Instagram"></a><button type="button" class="kakao-id" title="KakaoTalk ID a4rang2"><img src="/img/icons/kakao.svg" width="34" height="34" alt="KakaoTalk"></button></div></div>
+  <p class="kakao-msg" role="status" hidden>تم نسخ معرّف KakaoTalk <b>a4rang2</b>. في KakaoTalk أضف صديقًا بالمعرّف والصق المعرّف.</p></div><!--/topbar-->
 <div class="top">
   <picture><source srcset="/img/logo.webp" type="image/webp"><img src="/img/logo.png" width="1111" height="321" alt="عيادة أبكوجونغ سارانغي أبيوني لجراحة الفم والوجه والفكين"></picture>
 </div>
@@ -177,18 +191,16 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
   <h2>معلومات عن ضرس العقل</h2>
   <p>نشارك معلومات عن خلع ضرس العقل على YouTube والمدونة وInstagram (باللغة الكورية).</p>
   <div class="links">
-    <a href="https://www.youtube.com/@압구정사랑이아프니">YouTube<span>العناية بعد خلع ضرس العقل</span></a>
-    <a href="https://blog.naver.com/a4rang2">مدونة Naver<span>قصص عن خلع ضرس العقل</span></a>
-    <a href="https://www.instagram.com/a4rang2/">Instagram<span>أخبار العيادة</span></a>
+    <a href="https://www.youtube.com/@압구정사랑이아프니"><img src="/img/icons/youtube.svg" width="34" height="34" alt="">YouTube<span>العناية بعد خلع ضرس العقل</span></a>
+    <a href="https://blog.naver.com/a4rang2"><img src="/img/icons/blog.svg" width="34" height="34" alt="">مدونة Naver<span>قصص عن خلع ضرس العقل</span></a>
+    <a href="https://www.instagram.com/a4rang2/"><img src="/img/icons/instagram.svg" width="34" height="34" alt="">Instagram<span>أخبار العيادة</span></a>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="foot-icons"><nav class="flags" aria-label="اللغة"><a href="/" hreflang="ko" lang="ko" title="한국어"><img src="/img/icons/kr.svg" width="30" height="20" alt="한국어"></a><a href="/en/" hreflang="en" lang="en" title="English"><img src="/img/icons/us.svg" width="30" height="20" alt="English"></a><a href="/ja/" hreflang="ja" lang="ja" title="日本語"><img src="/img/icons/jp.svg" width="30" height="20" alt="日本語"></a><a href="/zh/" hreflang="zh" lang="zh" title="中文"><img src="/img/icons/cn.svg" width="30" height="20" alt="中文"></a><a href="/th/" hreflang="th" lang="th" title="ไทย"><img src="/img/icons/th.svg" width="30" height="20" alt="ไทย"></a><a href="/ar/" hreflang="ar" lang="ar" title="العربية" aria-current="page"><img src="/img/icons/ae.svg" width="30" height="20" alt="العربية"></a></nav><div class="sns"><a href="https://www.youtube.com/@압구정사랑이아프니" title="YouTube"><img src="/img/icons/youtube.svg" width="34" height="34" alt="YouTube"></a><a href="https://blog.naver.com/a4rang2" title="مدونة Naver"><img src="/img/icons/blog.svg" width="34" height="34" alt="مدونة Naver"></a><a href="https://www.instagram.com/a4rang2/" title="Instagram"><img src="/img/icons/instagram.svg" width="34" height="34" alt="Instagram"></a><button type="button" class="kakao-id" title="KakaoTalk ID a4rang2"><img src="/img/icons/kakao.svg" width="34" height="34" alt="KakaoTalk"></button></div></div>
-  <p class="kakao-msg" role="status" hidden>تم نسخ معرّف KakaoTalk <b>a4rang2</b>. في KakaoTalk أضف صديقًا بالمعرّف والصق المعرّف.</p>
   عيادة أبكوجونغ سارانغي أبيوني لجراحة الفم والوجه والفكين · الممثل: كيم هانغجين<br>
-  ‎3F, 22 Seolleung-ro 161-gil, Gangnam-gu, Seoul · <span dir="ltr">+82-10-2804-0432</span>
+  ‎3F, 22 Seolleung-ro 161-gil, Gangnam-gu, Seoul · <span dir="ltr" style="white-space:nowrap">+82-10-2804-0432</span>
 </footer>
 <script>
 document.querySelector('.kakao-id').addEventListener('click',function(){
