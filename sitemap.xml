@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://4n2.kr/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://4n2.kr/en/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://4n2.kr/ja/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://4n2.kr/zh/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://4n2.kr/th/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://4n2.kr/ar/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://4n2.kr/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/en/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/ja/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/zh/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/zh-Hant/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/th/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/vi/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/ms/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/mn/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://4n2.kr/ar/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>
