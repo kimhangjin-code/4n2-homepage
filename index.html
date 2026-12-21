@@ -102,6 +102,10 @@ ul{padding-left:20px;margin:8px 0}
 table{border-collapse:collapse;width:100%}
 td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{width:30%;color:var(--sub);font-weight:600}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.vgrid a{display:flex;align-items:center;gap:8px;padding:12px 10px;background:var(--bg);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.vgrid a b{flex:none;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#e62117;color:#fff;font-size:13px}
+@media(max-width:420px){.vgrid{grid-template-columns:repeat(2,1fr)}}
 .links a{display:block;position:relative;padding:12px 14px 12px 60px;margin:8px 0;background:var(--bg);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
 .links a span{display:block;font-weight:400;color:var(--sub);font-size:14px}
 .links a img{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:34px;height:34px}
@@ -233,6 +237,22 @@ footer{background:var(--bg);color:var(--sub);font-size:13px;text-align:center;pa
   </div>
   <p id="tmapNote">티맵은 휴대폰에 티맵 앱이 설치되어 있을 때 열립니다.</p>
   <img class="photo" src="img/building.jpg" width="1200" height="796" loading="lazy" alt="압구정사랑이아프니구강악안면외과치과의원 건물 외관과 간판, 압구정로데오역 근처 사랑니 발치 치과">
+</section>
+
+<section id="aftercare">
+  <h2>발치 후 주의사항 영상</h2>
+  <p>김항진 원장님이 직접 설명하는 1분 이내 쇼츠입니다. 발치 당일은 1~3편(지혈)부터 보세요.</p>
+  <div class="vgrid">
+    <a href="https://youtube.com/shorts/MAKSBfNyuIk"><b>1</b>지혈 1</a>
+    <a href="https://youtube.com/shorts/OBRH-6JUuN0"><b>2</b>지혈 2</a>
+    <a href="https://youtube.com/shorts/kCgEwETotds"><b>3</b>지혈 3</a>
+    <a href="https://youtube.com/shorts/pbNEX7MTvXg"><b>4</b>약 복용 1</a>
+    <a href="https://youtube.com/shorts/DZM0-BzLpdg"><b>5</b>약 복용 2</a>
+    <a href="https://youtube.com/shorts/qPADIgmdMEs"><b>6</b>약 복용 3</a>
+    <a href="https://youtube.com/shorts/OjJ-qqA9SEQ"><b>7</b>음식</a>
+    <a href="https://youtube.com/shorts/o4sGxNmumwE"><b>8</b>양치</a>
+    <a href="https://youtube.com/shorts/vW4L-NnRbXA"><b>9</b>운동</a>
+  </div>
 </section>
 
 <section id="more">
